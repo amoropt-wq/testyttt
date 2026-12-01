@@ -1,0 +1,6 @@
+{
+  "name": "Canggi",
+  "description": "Studio editor dan pembuat APK canggih dengan antarmuka layer, color grading, ikon, dan terjemahan visual layaknya mengedit foto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

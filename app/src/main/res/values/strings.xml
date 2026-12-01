@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Canggi</string>
+    <string name="studio_tagline">Studio Editor &amp; Pembuat APK Visual</string>
+    <string name="hub_hero_title">Edit APK Layaknya Edit Foto</string>
+    <string name="hub_hero_subtitle">Ubah ikon, warna tema, layer manifest, dan terjemahkan antarmuka aplikasi secara non-destruktif dengan pratinjau langsung.</string>
+    <string name="action_import_apk">Buka File APK / ZIP</string>
+    <string name="action_new_blueprint">Buat Proyek Baru</string>
+    <string name="section_recent_projects">Proyek Studio</string>
+    <string name="empty_projects_title">Belum Ada Proyek Studio</string>
+    <string name="empty_projects_desc">Impor file .apk dari perangkat atau buat blueprint aplikasi baru untuk mulai mengedit.</string>
+
+    <string name="tool_layers">Lapisan</string>
+    <string name="tool_adjust">Sesuaikan</string>
+    <string name="tool_color">Warna</string>
+    <string name="tool_icon">Ikon</string>
+    <string name="tool_translate">Terjemah</string>
+    <string name="tool_export">Ekspor</string>
+
+    <string name="action_undo">Urungkan</string>
+    <string name="action_redo">Ulangi</string>
+    <string name="action_split_view">Bandingkan</string>
+    <string name="action_back">Kembali</string>
+    <string name="label_original">Asli</string>
+    <string name="label_edited">Hasil Edit</string>
+    <string name="action_export_apk">Ekspor APK</string>
+    <string name="action_export_bundle">Ekspor Proyek ZIP</string>
+    <string name="action_translate_all">Terjemah Otomatis</string>
+    <string name="action_pick_icon">Pilih Gambar dari Galeri</string>
+    <string name="action_reset_icon">Reset Ikon Asli</string>
+</resources>
